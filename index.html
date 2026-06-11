@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas AI Travel Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="hero">
+            <div class="hero-text">
+                <span class="eyebrow">Atlas AI</span>
+                <h1>Atlas AI Travel Planner</h1>
+                <p>Chat with Atlas to get travel ideas, sample trip plans, and top destinations.</p>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="chat-card">
+                <div class="chat-header">
+                    <div>
+                        <h2>Travel Chat</h2>
+                        <p>Ask a travel question or choose one of the sample prompts.</p>
+                    </div>
+                </div>
+
+                <div id="chatWindow" class="chat-window">
+                    <div class="message bot">
+                        <div class="message-label">Atlas</div>
+                        <p>Hello! I am Atlas. Tell me where you want to go and what kind of trip you need.</p>
+                    </div>
+                </div>
+
+                <form id="chatForm" class="chat-form" onsubmit="sendMessage(event)">
+                    <input id="chatInput" type="text" placeholder="Ask about Goa, Manali, Jaipur, budget, or tips..." autocomplete="off">
+                    <button type="submit">Send</button>
+                </form>
+
+                <div class="prompt-buttons">
+                    <button type="button" onclick="usePrompt('Plan Goa trip for 3 days')">Plan Goa trip for 3 days</button>
+                    <button type="button" onclick="usePrompt('Plan Manali trip under ₹20,000')">Plan Manali trip under ₹20,000</button>
+                    <button type="button" onclick="usePrompt('Suggest places in Jaipur')">Suggest places in Jaipur</button>
+                </div>
+
+                <section class="details-card">
+                    <div class="details-header">
+                        <h3>Travel details form</h3>
+                        <p>Fill in your trip details and click Generate Plan.</p>
+                    </div>
+                    <form id="detailsForm" class="details-form" onsubmit="generatePlan(event)">
+                        <input id="destinationInput" type="text" placeholder="Destination" autocomplete="off">
+                        <input id="peopleInput" type="number" placeholder="Number of people" min="1" value="1">
+                        <input id="budgetInput" type="number" placeholder="Budget in ₹" min="1000" step="100" value="20000">
+                        <input id="daysInput" type="number" placeholder="Number of days" min="1" max="14" value="3">
+                        <button type="submit">Generate Plan</button>
+                    </form>
+                </section>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>Upgrade Atlas AI.
+
+Add travel details form:
+
+- Destination
+- Number of people
+- Budget
+- Number of days
+
+When user clicks Generate Plan:
+
+Show:
+1. Day-wise itinerary
+2. Estimated budget breakdown
+   - Travel
+   - Hotel
+   - Food
+   - Activities
+
+3. Suggested hotel category:
+   - Budget
+   - Mid-range
+   - Luxury
+
+Use sample calculations.Upgrade Atlas AI.
+
+Add travel details form:
+
+- Destination
+- Number of people
+- Budget
+- Number of days
+
+When user clicks Generate Plan:
+
+Show:
+1. Day-wise itinerary
+2. Estimated budget breakdown
+   - Travel
+   - Hotel
+   - Food
+   - Activities
+
+3. Suggested hotel category:
+   - Budget
+   - Mid-range
+   - Luxury
+
+Use sample calculations.
